@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Cuisine Guide</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; line-height: 1.6; background: #fafafa; color: #333; }
+    header { background: #b22222; color: #fff; padding: 20px; text-align: center; }
+    nav { background: #333; padding: 10px; text-align: center; }
+    nav a { color: #fff; margin: 0 15px; text-decoration: none; }
+    section { padding: 20px; max-width: 900px; margin: auto; }
+    h2 { color: #b22222; border-bottom: 2px solid #ddd; padding-bottom: 5px; }
+    ul { margin-left: 20px; }
+    footer { background: #333; color: #fff; text-align: center; padding: 15px; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌍 World Cuisine Guide</h1>
+    <p>Explore Italian, Mexican, Asian, Middle Eastern, and Indonesian food traditions</p>
+  </header>
+
+  <nav>
+    <a href="#italian">Italian</a>
+    <a href="#mexican">Mexican</a>
+    <a href="#asian">Asian</a>
+    <a href="#indian">Indian</a>
+    <a href="#middleeast">Middle Eastern</a>
+    <a href="#indonesian">Indonesian</a>
+  </nav>
+
+  <!-- Italian -->
+  <section id="italian">
+    <h2>🇮🇹 Italian Cuisine</h2>
+    <h3>Ingredients</h3>
+    <ul>
+      <li>Oregano, basil</li>
+      <li>Mozzarella</li>
+      <li>Porcini mushrooms</li>
+      <li>Olive oil</li>
+      <li>Tomatoes</li>
+    </ul>
+    <h3>Equipment</h3>
+    <ul>
+      <li>Pasta maker</li>
+      <li>Pizza oven</li>
+      <li>Gnocchi board</li>
+      <li>Cast iron pan</li>
+      <li>Wooden spoons</li>
+    </ul>
+    <h3>Customs</h3>
+    <p>Meals are social rituals, recipes are passed down generations, and hospitality is central.</p>
+    <h3>Signature Dishes</h3>
+    <p><strong>Emilia Romagna:</strong> Tagliatelle al ragù, Lasagna alla Bolognese, Tortellini.</p>
+    <p><strong>Sicily:</strong> Arancini, Caponata, Granita.</p>
+    <h3>Desserts</h3>
+    <ul>
+      <li>Tiramisu</li>
+      <li>Panna Cotta</li>
+      <li>Gelato</li>
+      <li>Affogato</li>
+    </ul>
+  </section>
+
+  <!-- Mexican -->
+  <section id="mexican">
+    <h2>🇲🇽 Mexican Cuisine</h2>
+    <h3>Core Ingredients</h3>
+    <ul>
+      <li>Corn tortillas</li>
+      <li>Beans</li>
+      <li>Chillies</li>
+      <li>Tomatoes, cilantro, lime, avocado</li>
+      <li>Cheese (queso fresco, cotija)</li>
+    </ul>
+    <h3>Popular Dishes</h3>
+    <p>Empanadas, Guacamole, Tapas (grilled corn, mini tacos, ceviche, nachos, quesadillas, fried squid).</p>
+    <h3>Why Tapas?</h3>
+    <p>Tapas restaurants are popular for variety, social dining, and sampling without committing to one dish.</p>
+  </section>
+
+  <!-- Asian -->
+  <section id="asian">
+    <h2>🌏 Asian Cuisine</h2>
+    <h3>Regions</h3>
+    <p>East Asia (China, Japan, Korea), Southeast Asia (Thailand, Vietnam, Indonesia, Malaysia, Philippines), South Asia (India, Pakistan, Sri Lanka, Bangladesh), Central Asia (Kazakhstan, Uzbekistan).</p>
+    <h3>Ingredients</h3>
+    <ul>
+      <li>Rice, soy sauce, ginger, garlic</li>
+      <li>Coconut milk, fish sauce</li>
+      <li>Noodles, eggs</li>
+    </ul>
+    <h3>Specialties</h3>
+    <p>China: Peking duck, dim sum | Japan: sushi, tempura | Thailand: Tom yum, green curry | Vietnam: Pho, banh mi | Korea: Kimchi, bibimbap.</p>
+  </section>
+
+  <!-- Indian -->
+  <section id="indian">
+    <h2>🇮🇳 Indian Cuisine</h2>
+    <h3>Ingredients</h3>
+    <ul>
+      <li>Spices, onions, tomatoes</li>
+      <li>Lentils, rice, yogurt, ghee</li>
+    </ul>
+    <h3>Techniques</h3>
+    <p>Tempering, slow simmering, marinating, steaming, roasting and grinding spices.</p>
+    <h3>Regional Specialties</h3>
+    <p>Punjab: Butter chicken, saag, naan | West Bengal: Fish curry, sweet yogurt, kulfi.</p>
+    <h3>Desserts</h3>
+    <ul>
+      <li>Kulfi</li>
+      <li>Pista barfi</li>
+      <li>Jalebi</li>
+      <li>Kheer</li>
+      <li>Gulab jamun</li>
+    </ul>
+  </section>
+
+  <!-- Middle Eastern -->
+  <section id="middleeast">
+    <h2>🌙 Middle Eastern Cuisine</h2>
+    <h3>Ingredients</h3>
+    <ul>
+      <li>Olive oil, lentils, chickpeas</li>
+      <li>Garlic, cumin, sumac</li>
+      <li>Yogurt, flatbread</li>
+    </ul>
+    <h3>Specialties</h3>
+    <p>Lebanon: Tabbouleh, kebbeh, hummus | Iran: Saffron rice, pomegranate stew | Turkey: Doner kebab, baklava | Morocco: Couscous, tagine | Egypt: Koshari, molokhia.</p>
+  </section>
+
+  <!-- Indonesian -->
+  <section id="indonesian">
+    <h2>🇮🇩 Indonesian Cuisine</h2>
+    <h3>Ingredients</h3>
+    <ul>
+      <li>Rice, shallots, lemongrass</li>
+      <li>Coconut milk, shrimp paste</li>
+      <li>Tamarind, garlic</li>
+    </ul>
+    <h3>Signature Dishes</h3>
+    <p>Nasi goreng, Satay chicken, Mi goreng, Grilled fish, Tempeh, Soto.</p>
+    <h3>Celebration Dish</h3>
+    <p>Ketupat: rice cakes wrapped in palm leaves, eaten during Eid.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 World Cuisine Guide | Created for educational purposes</p>
+  </footer>
+</body>
+</html>
